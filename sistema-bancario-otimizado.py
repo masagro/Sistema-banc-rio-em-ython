@@ -1,30 +1,35 @@
-menu = """"
-[1] Saldo
-[2] Deposito
-[3] Saque
-[4] Adicionar novo cliente
-[5] Criar conta corrente
+def menu_dos():
+    largura = 60
 
-[0] Sair
-"""
+    print("+" + "-"*largura + "+")
+    print("|{:^60}|".format("SISTEMA BANCÁRIO - MENU PRINCIPAL"))
+    print("+" + "-"*largura + "+")
+    print("| {:<59}|".format("[1] Saldo"))
+    print("| {:<59}|".format("[2] Depósito"))
+    print("| {:<59}|".format("[3] Saque"))
+    print("| {:<59}|".format("[4] Adicionar novo cliente"))
+    print("| {:<59}|".format("[5] Criar conta corrente"))
+    print("| {:<59}|".format("[0] Sair"))
+    print("+" + "-"*largura + "+")
+
 client_list = [
-    {89645213801: {'name': 'Ana', 'birth_data': '12/12/1986', 'full_address': 'Rua Faraó - 58 - Egito - Alexania/GO', 'current_account': False}},
-    {58796321458: {'name': 'Bruno', 'birth_data': '01/01/1990','full_address': 'Rua Sol - 10 - Egito - Alexania/GO', 'current_account': False}},
-    {12365478901: {'name': 'Carla', 'birth_data': '23/03/1985','full_address': 'Av. das Flores - 25 - Brasil - Brasília/DF', 'current_account': False}},
-    {32178965402: {'name': 'Diego', 'birth_data': '15/07/1992','full_address': 'Rua Atlântida - 89 - Grécia - Atenas', 'current_account': False}},
-    {95175345609: {'name': 'Eduarda', 'birth_data': '06/06/1988','full_address': 'Rua Pôr do Sol - 12 - Egito - Alexania/GO', 'current_account': False}},
-    {78945612378: {'name': 'Felipe', 'birth_data': '27/11/1981','full_address': 'Av. Central - 90 - Brasil - Goiânia/GO', 'current_account': False}},
-    {65498732100: {'name': 'Gabriela', 'birth_data': '05/05/1995','full_address': 'Rua Primavera - 33 - França - Paris', 'current_account': False}},
-    {85214796333: {'name': 'Henrique', 'birth_data': '08/04/1980','full_address': 'Av. das Palmeiras - 75 - Brasil - Recife/PE', 'current_account': False}},
-    {14725836911: {'name': 'Isabela', 'birth_data': '22/08/1993','full_address': 'Rua Verde - 14 - Egito - Alexania/GO', 'current_account': False}},
-    {96385274122: {'name': 'João', 'birth_data': '10/12/1987','full_address': 'Rua das Oliveiras - 19 - Grécia - Atenas', 'current_account': False}},
-    {25836914733: {'name': 'Karen', 'birth_data': '14/07/1991','full_address': 'Rua Rosa - 88 - Brasil - São Paulo/SP', 'current_account': False}},
-    {74185296344: {'name': 'Lucas', 'birth_data': '30/10/1989','full_address': 'Av. Nilo - 47 - Egito - Alexania/GO', 'current_account': False}},
-    {36925814755: {'name': 'Mariana', 'birth_data': '12/01/1997','full_address': 'Rua das Estrelas - 101 - França - Lyon', 'current_account': False}},
-    {15935748666: {'name': 'Nicolas', 'birth_data': '05/02/2084','full_address': 'Rua Azul - 07 - Egito - Alexania/GO', 'current_account': False}},
-    {75395185277: {'name': 'Olívia', 'birth_data': '09/11/1999','full_address': 'Av. Marítima - 56 - Brasil - Salvador/BA', 'current_account': False}},
-    {98765432188: {'name': 'Paulo', 'birth_data': '17/12/1983', 'full_address': 'Rua das Pirâmides - 05 - Egito - Alexania/GO', 'current_account': False}}]
-
+    {98765432188: {'name': 'Paulo Henrique Souza', 'birth_data': '17/12/1983', 'full_address': 'Rua das Pirâmides - 05 - Egito - Alexania/GO', 'current_account': True, 'balance': 1200.0, 'limit': 600.0}},
+    {12345678901: {'name': 'Maria Clara Fernandes', 'birth_data': '10/03/1990', 'full_address': 'Av. Central - 100 - Centro - Goiânia/GO', 'current_account': True, 'balance': 2500.0, 'limit': 800.0}},
+    {22345678902: {'name': 'João Pedro Martins', 'birth_data': '22/07/1985', 'full_address': 'Rua das Flores - 22 - Jardim - Brasília/DF', 'current_account': True, 'balance': 900.0, 'limit': 500.0}},
+    {32345678903: {'name': 'Ana Beatriz Lima', 'birth_data': '05/11/1992', 'full_address': 'Rua das Acácias - 12 - Sul - Palmas/TO', 'current_account': True, 'balance': 3100.0, 'limit': 1000.0}},
+    {42345678904: {'name': 'Carlos Eduardo Moreira', 'birth_data': '14/05/1978', 'full_address': 'Quadra 7 - Lote 8 - Norte - Anápolis/GO', 'current_account': True, 'balance': 760.0, 'limit': 400.0}},
+    {52345678905: {'name': 'Juliana Ribeiro Costa', 'birth_data': '30/09/1989', 'full_address': 'Rua Alfa - 45 - Setor Oeste - Goiânia/GO', 'current_account': True, 'balance': 1800.0, 'limit': 700.0}},
+    {62345678906: {'name': 'Rafael Augusto Nunes', 'birth_data': '19/01/1980', 'full_address': 'Rua Beta - 77 - Centro - Aparecida de Goiânia/GO', 'current_account': True, 'balance': 420.0, 'limit': 300.0}},
+    {72345678907: {'name': 'Fernanda Cristina Duarte', 'birth_data': '28/04/1995', 'full_address': 'Travessa Azul - 18 - Vista Alegre - Goiânia/GO', 'current_account': True, 'balance': 5000.0, 'limit': 1500.0}},
+    {82345678908: {'name': 'Marcos Vinícius Andrade', 'birth_data': '11/02/1982', 'full_address': 'Rua do Sol - 99 - Oeste - Rio Verde/GO', 'current_account': True, 'balance': 650.0, 'limit': 350.0}},
+    {92345678909: {'name': 'Patrícia Gomes Figueiredo', 'birth_data': '07/08/1988', 'full_address': 'Rua das Palmeiras - 08 - Jardim Europa - Goiânia/GO', 'current_account': True, 'balance': 2600.0, 'limit': 900.0}},
+    {11345678900: {'name': 'Leonardo Silva Barros', 'birth_data': '25/12/1991', 'full_address': 'Rua Bambu - 44 - Centro - Itumbiara/GO', 'current_account': True, 'balance': 1450.0, 'limit': 600.0}},
+    {21345678910: {'name': 'Aline Torres Mendes', 'birth_data': '03/06/1987', 'full_address': 'Rua Cedro - 12 - Vila Nova - Goiânia/GO', 'current_account': True, 'balance': 3200.0, 'limit': 1200.0}},
+    {31345678911: {'name': 'Thiago Moura Batista', 'birth_data': '16/10/1993', 'full_address': 'Av. das Américas - 200 - Centro - Caldas Novas/GO', 'current_account': True, 'balance': 890.0, 'limit': 450.0}},
+    {41345678912: {'name': 'Larissa Queiroz Pinto', 'birth_data': '09/01/1984', 'full_address': 'Rua Pérola - 06 - Setor Bueno - Goiânia/GO', 'current_account': True, 'balance': 2750.0, 'limit': 850.0}},
+    {51345678913: {'name': 'Ricardo Monteiro Vasconcelos', 'birth_data': '21/03/1979', 'full_address': 'Rua Cristal - 33 - Centro - Jataí/GO', 'current_account': True, 'balance': 1300.0, 'limit': 550.0}}
+]
+    
 
 def new_client(*, client_list):
 
@@ -62,7 +67,6 @@ def new_client(*, client_list):
 
         client_list.append(new_client_data)
         return client_list
-
 
 def new_account(*, client_list):
 
@@ -120,10 +124,101 @@ def new_account(*, client_list):
         print(f'O cliente com cpf: {cpf} não esta cadastrado. Realize o cadastro por meio da opção [4] do menu!')
         return
 
+def bank_balance(*, client_list):
+    
+    cpf = int(input('CPF do ciente sem traços e pontos *33322211100*: '))
+
+    for item in client_list:
+        if cpf in item and item[cpf]['current_account'] == True:
+
+            data = item[cpf]
+            print("+" + "-"*60 + "+")
+            print("|{:^60}|".format("SALDO BANCÁRIO"))
+            print("+" + "-"*60 + "+")
+            print("| {:<59}|".format(f"CPF: {cpf}"))
+            print("| {:<59}|".format(f"Nome: {data['name']}"))
+            print("| {:<59}|".format(f"Saldo da conta: R$ {data['balance']:,.2f}"))
+            print("| {:<59}|".format(f"Crédito disponível: R$ {data['limit']:,.2f}"))
+            print("| {:<59}|".format(f"Total disponível para saque: R$ {data['balance'] + data['limit']:,.2f}"))
+            print("+" + "-"*60 + "+")
+
+            return
+
+    else:
+        print(f'O cliente com cpf: {cpf} não esta cadastrado ou não possui conta corrente. Realize o cadastro por meio da opção [4] do menu!')
+        return    
+
+def bank_withdraw(*, client_list):
+    cpf = int(input('CPF do ciente sem traços e pontos *33322211100*: '))
+
+    for item in client_list:
+        if cpf in item and item[cpf]['current_account'] == True:
+            amount_withdraw = float(input('Qual o valor do saque? R$ '))
+
+            total_available = item[cpf]['balance'] + item[cpf]['limit']
+
+            if amount_withdraw > total_available:
+                print("+" + "-"*60 + "+")
+                print("|{:^60}|".format("SALDO INSUFICIENTE PARA SAQUE"))
+                print("+" + "-"*60 + "+")
+                print("| {:<59}|".format(f"Saldo da conta: R$ {item[cpf]['balance']:,.2f}"))
+                print("| {:<59}|".format(f"Crédito disponível: R$ {item[cpf]['limit']:,.2f}"))
+                print("| {:<59}|".format(f"Total disponível para saque: R$ {total_available:,.2f}"))
+                print("+" + "-"*60 + "+")
+                return
+
+            else:
+                # Lógica para saque
+                if amount_withdraw <= item[cpf]['balance']:
+                    item[cpf]['balance'] -= amount_withdraw
+                else:
+                    remaining_withdraw = amount_withdraw - item[cpf]['balance']
+                    item[cpf]['balance'] = 0
+                    item[cpf]['limit'] -= remaining_withdraw
+
+                print("+" + "-"*60 + "+")
+                print("|{:^60}|".format("SAQUE REALIZADO COM SUCESSO"))
+                print("+" + "-"*60 + "+")
+                print("| {:<59}|".format(f"Novo saldo da conta: R$ {item[cpf]['balance']:,.2f}"))
+                print("| {:<59}|".format(f"Novo crédito disponível: R$ {item[cpf]['limit']:,.2f}"))
+                print("| {:<59}|".format(f"Total disponível para saque: R$ {item[cpf]['balance'] + item[cpf]['limit']:,.2f}"))
+                print("+" + "-"*60 + "+")
+
+                return client_list
+
+def bank_deposit(*, client_list):
+    cpf = int(input('CPF do ciente sem traços e pontos *33322211100*: '))
+
+    for item in client_list:
+        if cpf in item and item[cpf]['current_account'] == True:
+            amount_deposit = float(input('Qual o valor do depósito? R$ '))
+
+            item[cpf]['balance'] += amount_deposit
+
+            print("+" + "-"*60 + "+")
+            print("|{:^60}|".format("DEPÓSITO REALIZADO COM SUCESSO"))
+            print("+" + "-"*60 + "+")
+            print("| {:<59}|".format(f"Novo saldo da conta: R$ {item[cpf]['balance']:,.2f}"))
+            print("| {:<59}|".format(f"Crédito disponível: R$ {item[cpf]['limit']:,.2f}"))
+            print("| {:<59}|".format(f"Total disponível para saque: R$ {item[cpf]['balance'] + item[cpf]['limit']:,.2f}"))
+            print("+" + "-"*60 + "+")
+
+            return client_list
 
 while True:
 
-    select = int(input(menu))
+    menu_dos()
+
+    select = int(input("Selecione uma opção: "))
+
+    if select ==1:
+        bank_balance(client_list=client_list)
+    
+    if select == 2:
+        bank_deposit(client_list=client_list)
+
+    if select == 3:
+        bank_withdraw(client_list=client_list)
 
     if select == 4:
 
@@ -132,5 +227,9 @@ while True:
     if select == 5:
         new_account(client_list=client_list)
 
-    if select == 11:
-        print(client_list)
+    if select == 0:
+        print("+" + "-"*60 + "+")
+        print("|{:^60}|".format("Obrigado por utilizar nosso sistema bancário."))
+        print("|{:^60}|".format("Até logo!"))
+        print("+" + "-"*60 + "+")
+        break

@@ -1,0 +1,5 @@
+# Ignorar diretórios de cache do Python e arquivos compilados
+__pycache__/
+*.py[cod]
+*$py.class
+/sistema-bancario.py
